@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+type: software
+title: "Revision risk: code and data"
+authors:
+  - family-names: Lei
+    given-names: Ruian
+    affiliation: "University of Electronic Science and Technology of China"
+  - family-names: Ren
+    given-names: Yazhou
+    affiliation: "University of Electronic Science and Technology of China"
+  - family-names: Xu
+    given-names: Zenglin
+    affiliation: "Fudan University"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ryannL057/revision-risk"
+preferred-citation:
+  type: article
+  title: "Question Selection and Answer Scoring Shape Revision Risk in Recurrent Language Models"
+  authors:
+    - family-names: Lei
+      given-names: Ruian
+    - family-names: Ren
+      given-names: Yazhou
+    - family-names: Xu
+      given-names: Zenglin
+  journal: "Applied Sciences"
+  year: 2026
+  volume: 16
+  issue: 19
+  start: 9857
+  doi: "10.3390/app16199857"
+  url: "https://www.mdpi.com/2076-3417/16/19/9857"
