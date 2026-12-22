@@ -103,14 +103,14 @@ def figure_1(found: dict):
 
 def figure_2(found: dict):
     """Risk by the length exponent of the answers and the length exponent of the margins."""
-    fig = plt.figure(figsize=(9, 7), layout="constrained")
+    fig = plt.figure(figsize=(9, 7.3), layout="constrained")
     for sub, unit, letter in zip(fig.subfigures(2, 1, hspace=0.04), ("token", "byte"), "ab"):
         sub.suptitle(f"{letter}  From sum (0) to {unit} score (1)", x=0.01, ha="left")
         axes = sub.subplots(1, 3, sharey=True)
         for ax, (key, cohort) in zip(axes, COHORTS.items()):
             risk = np.array(found[key]["figure 2"][unit]["risk"])
             image = ax.imshow(risk, origin="lower", extent=(-0.05, 1.05, -0.05, 1.05),
-                              cmap=BLUES, vmin=0, vmax=35)
+                              cmap=BLUES, vmin=0, vmax=35, aspect="auto")
             ax.plot([0, 1], [0, 1], color=MUTED, lw=1.2, ls=(0, (5, 3.5)))
             # A dot marks the lowest risk in each row, at the smallest exponent if several tie.
             lowest = np.argmax(risk <= risk.min(axis=1, keepdims=True) + 1e-9, axis=1)

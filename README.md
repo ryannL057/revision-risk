@@ -89,7 +89,7 @@ python score.py --model ouro --task arc --questions 20 --output output/ouro-arc.
 python revision_risk.py output/ouro-arc.npz --anchor 2
 ```
 
-On an RTX 4090, either model scores these 20 questions in less than a minute. Ouro needs 6 GB of GPU memory and Huginn 8 GB. The first run also downloads the model, 5 GB for Ouro and 16 GB for Huginn.
+On an RTX 4090, either model scores these 20 questions in less than a minute. GPU memory peaks at about 6 GB for Ouro and 8 GB for Huginn. The first run also downloads the model, 5 GB for Ouro and 16 GB for Huginn.
 
 We recomputed every score in `data/` on that GPU with PyTorch 2.10 and got the same values to the last stored digit. Expect small differences in other setups, because the models run in 16-bit precision.
 
